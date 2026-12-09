@@ -30,4 +30,4 @@ python main.py
 
 ## Contributors
 
-- AmirAli Sharifi
+- AmirAli Sharif
